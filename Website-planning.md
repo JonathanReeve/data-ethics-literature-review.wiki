@@ -16,9 +16,18 @@ The second web prototype should include (June 23):
    + Literature
      - Functions as a recommendation engine for literature based on similarity 
      - Topic modeling might also be useful.  
-     - The proximity of two texts' nodes is based on their similarity in terms of word embedding/semantic similarity  
+     - The proximity of two texts' nodes is based on their similarity in terms of word embedding/semantic similarity 
+
+Further thinking about roadmap to support syllabus design and research goals for article.  Addition of "future iteration" goals, if deemed priority) (June 23- July 1)
+
+Syllabus draft, literature assigned (July 7)
+
+Journal article draft (July 21)
+
+Journal article submission-ready (August 4)
 
 Future iterations should:
+- Possibly represent the % similarity between courses
 - A geographic map of university locations
 - A form that requests user-submitted date:  additional course and text information
 
