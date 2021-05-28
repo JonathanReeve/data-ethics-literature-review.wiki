@@ -28,7 +28,11 @@ Journal article submission-ready (August 4)
 
 Final syllabus (August 27)
 
-Future iterations should:
+Submit to Committee on Instruction (September 1) 
+
+
+
+Future iterations of website should:
 - Possibly represent the % similarity between courses
 - A geographic map of university locations
 - A form that requests user-submitted date:  additional course and text information
