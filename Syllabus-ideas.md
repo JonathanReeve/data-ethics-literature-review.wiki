@@ -12,6 +12,14 @@ Personal health data - wearable devices - where does it go and secret health sco
 
 Possibility of building different data ethics modules.  Some could be community-engaged.  Students could choose between existing modules and also develop new ones through the course of the semester that other students could use in the future. 
 
+Module ideas:
+1. How word embeddings can perpetuate bias
+2. Personal health data - how it is collected, sold, and used against you (as well as the potential to help you through medical surveillance or public health research)
+3. Gray areas of data research and whether it is human subject research.  How it should be regulated.  Yahoo released a big data set of everyone's browser history and what people typed into Yahoo search.  It was anonymized and names were replaced by user ID.  But it was easy to re-identify people based on searching for your locality, identify your gender, where you work....that data set is still being analyzed to this day.  
+4. https://www.technologyreview.com/2019/10/17/75285/ai-fairer-than-judge-criminal-risk-assessment-algorithm/
+
+
+
 
 
 
