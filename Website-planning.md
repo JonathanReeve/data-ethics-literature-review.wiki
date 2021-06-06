@@ -1,4 +1,4 @@
-The first web prototype should include, at minimum (June 9): 
+The [first web prototype (milestone 1)](https://github.com/JonathanReeve/data-ethics-literature-review/milestone/1) should include, at minimum (June 9): 
  - Course explorer:
    + Universities are nodes - size correlates with # of courses given
    + Courses are nodes 
@@ -11,7 +11,7 @@ The first web prototype should include, at minimum (June 9):
          + Clicking on a course node takes you to the course explorer
    + Edges are citations between them (directed; arrows)
 
-The second web prototype should include (June 23):
+The [second web prototype (milestone 2)](https://github.com/JonathanReeve/data-ethics-literature-review/milestone/2) should include (June 23):
 - Text analysis of:
    + Literature
      - Functions as a recommendation engine for literature based on similarity 
